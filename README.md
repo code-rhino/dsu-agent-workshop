@@ -1,4 +1,4 @@
-# 🦸 AI Agents Workshop
+# AI Agents Workshop
 
 **Give Your AI Superpowers: Building AI Agents with Ollama + FastAPI**
 
